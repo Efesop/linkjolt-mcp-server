@@ -1,5 +1,7 @@
 # LinkJolt MCP Server
 
+[![LinkJolt MCP server on Glama](https://glama.ai/mcp/servers/Efesop/linkjolt-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/Efesop/linkjolt-mcp-server) [![LinkJolt MCP connector on Glama](https://glama.ai/mcp/connectors/io.linkjolt/linkjolt/badges/score.svg)](https://glama.ai/mcp/connectors/io.linkjolt/linkjolt)
+
 Set up and run your [LinkJolt](https://www.linkjolt.io) affiliate program from your AI assistant. Plan a commission, create a campaign, add tracking to your site, invite affiliates, approve sales and see who you owe, all in plain language.
 
 LinkJolt is affiliate software for SaaS and online businesses that pay affiliates to promote their own product. It tracks sales through links and coupon codes on Stripe, Paddle, Polar, Creem, Lemon Squeezy, Gumroad and more, and takes 0% of affiliate sales.
